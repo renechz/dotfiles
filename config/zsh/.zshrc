@@ -16,10 +16,6 @@ export CLICOLOR=1
 export FZF_DEFAULT_COMMAND="fd --type file --follow --hidden --exclude .git"
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 
-# General
-export VISUAL=vim
-export EDITOR=$VISUAL
-
 # https://docs.brew.sh/Analytics
 export HOMEBREW_NO_ANALYTICS=1
 
