@@ -14,7 +14,7 @@ alias zshrc="$EDITOR $ZDOTDIR/.zshrc"
 alias clauderc="$EDITOR $HOME/.claude/settings.json"
 alias claudemd="$EDITOR $HOME/.claude/CLAUDE.md"
 unalias claudetm 2>/dev/null
-claudetm() { (cd "$HOME/Workbench" && claude --agent tour-manager "$@") }
+claudetm() { (cd "$HOME/Workbench" && claude --agent tour-manager --name tour-manager "$@") }
 alias tmrc="$EDITOR $HOME/.claude/agents/tour-manager.md $HOME/.claude/tour-manager/*.md"
 
 alias ff="fzf --preview 'bat --style=numbers --color=always {}'"
