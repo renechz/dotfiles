@@ -56,7 +56,8 @@ packadd! editorconfig
 
 set background=dark
 set termguicolors
-colorscheme unokai
+" colorscheme unokai
+colorscheme rosepine_moon
 " }}}
 " Set custom grepprg {{{
 if executable('rg')
@@ -123,7 +124,7 @@ cnoremap <Esc>f <S-Right>
 " junegunn/fzf.vim {{{
 nnoremap <c-p> :Files<cr>
 nnoremap <silent> <leader>B :Buffers<CR>
-nnoremap <silent> <leader>; :BLines<CR>
+nnoremap <silent> <leader>; :Rg<CR>
 nnoremap <silent> <leader>[ :BTags<CR>
 nnoremap <silent> <leader>] :Tags<CR>
 nnoremap <silent> <leader>? :History<CR>
