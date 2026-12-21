@@ -3,6 +3,7 @@
   templatedir = ~/.git_template
 [push]
   default = current
+	autoSetupRemote = true
 [color]
   ui = auto
 [alias]
@@ -17,6 +18,7 @@
 [core]
   excludesfile = ~/.gitignore
   autocrlf = input
+	pager = hunk pager
 [merge]
   ff = only
 [commit]
@@ -36,3 +38,15 @@
   fetchexclude = *
 [include]
   path = ~/.gitconfig.local
+[hook "hk-commit-msg"]
+	command = test \"${HK:-1}\" = \"0\" || mise exec -- hk run commit-msg --from-hook \"$@\"
+	event = commit-msg
+[hook "hk-pre-commit"]
+	command = test \"${HK:-1}\" = \"0\" || mise exec -- hk run pre-commit --from-hook --staged \"$@\"
+	event = pre-commit
+[hook "hk-pre-push"]
+	command = test \"${HK:-1}\" = \"0\" || mise exec -- hk run pre-push --from-hook \"$@\"
+	event = pre-push
+[hook "hk-prepare-commit-msg"]
+	command = test \"${HK:-1}\" = \"0\" || mise exec -- hk run prepare-commit-msg --from-hook \"$@\"
+	event = prepare-commit-msg
