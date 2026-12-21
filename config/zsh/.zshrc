@@ -48,8 +48,6 @@ else
   compinit -C;
 fi;
 
-# ZOXIDE
-eval "$(zoxide init zsh)"
 
 # PATH
 
@@ -61,10 +59,13 @@ PATH=".git/safe/../../bin:$PATH"
 # PATH="$HOME/.npm-packages/bin:$PATH"
 #
 # 1PASSWORD
-source "$XDG_CONFIG_HOME/op/plugins.sh"
+# source "$XDG_CONFIG_HOME/op/plugins.sh"
 
 # MISE
-eval "$(/opt/homebrew/bin/mise activate zsh)"
+eval "$($HOME/.local/bin/mise activate zsh)"
+
+# ZOXIDE
+eval "$(zoxide init zsh)"
 
 export -U PATH
 
