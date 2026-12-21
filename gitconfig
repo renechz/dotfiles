@@ -1,6 +1,5 @@
 [init]
   defaultBranch = main
-  templatedir = ~/.git_template
 [push]
   default = current
 	autoSetupRemote = true
@@ -29,13 +28,6 @@
   autosquash = true
 [diff]
   colorMoved = zebra
-[filter "lfs"]
-  clean = git-lfs clean -- %f
-  smudge = git-lfs smudge -- %f
-  process = git-lfs filter-process
-  required = true
-[lfs]
-  fetchexclude = *
 [include]
   path = ~/.gitconfig.local
 [hook "hk-commit-msg"]

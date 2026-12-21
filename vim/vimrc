@@ -34,7 +34,6 @@ set undolevels=1000
 set signcolumn=yes
 set smartcase
 set showcmd
-set tags^=./.git/tags;
 set ttimeout
 set ttimeoutlen=100
 set ttyfast
@@ -125,8 +124,6 @@ cnoremap <Esc>f <S-Right>
 nnoremap <c-p> :Files<cr>
 nnoremap <silent> <leader>B :Buffers<CR>
 nnoremap <silent> <leader>; :Rg<CR>
-nnoremap <silent> <leader>[ :BTags<CR>
-nnoremap <silent> <leader>] :Tags<CR>
 nnoremap <silent> <leader>? :History<CR>
 " }}}
 " lifepillar/colortemplate {{{
