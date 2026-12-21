@@ -15,7 +15,6 @@
   st = status
   di = diff
 [core]
-  excludesfile = ~/.gitignore
   autocrlf = input
 	pager = hunk pager
 [merge]

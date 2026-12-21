@@ -1,4 +1,3 @@
-.netrwhist
-vim/autoload/plug.vim
-vim/bundle
-vim/sessions
+# mise reads these files on this machine only.
+*.local.toml
+!files/templates/config.local.toml

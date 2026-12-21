@@ -1,0 +1,13 @@
+# Machine-only mise config. bin/bootstrap copies this file once to
+# ~/.config/mise/config.local.toml (mode 0600) and never overwrites it.
+# No repo tracks the copy: keep work tools, tokens, and local aliases here.
+
+# Tools for this machine only.
+[tools]
+
+# Tokens and other values for this machine. mise activate exports them.
+# Example: GH_TOKEN = "..."
+[env]
+
+# Aliases for this machine only.
+[shell_alias]

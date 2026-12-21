@@ -1,0 +1,68 @@
+[tools]
+ruby = "4.0.10"
+node = "26.15.1"
+rust = "1.100.1"
+python = "3.15"
+uv = "latest"
+1password-cli = "latest"
+claude = { version = "latest", minimum_release_age = "0d" }
+copier = "latest"
+copilot = "latest"
+fd = "latest"
+fzf = "latest"
+gh = "latest"
+hk = { version = "latest", minimum_release_age = "0d" }
+hunk = { version = "latest", minimum_release_age = "0d" }
+jq = "latest"
+just = "latest"
+lazydocker = "latest"
+oxfmt = "latest"
+oxlint = "latest"
+pi = { version = "latest", minimum_release_age = "3d" }
+pitchfork = "latest"
+pkl = "latest"
+redis = "latest"
+ripgrep = "latest"
+starship = "latest"
+vim = "latest"
+zoxide = "latest"
+opencode = { version = "latest", minimum_release_age = "3d" }
+"npm:@sentry/dotagents" = "latest"
+"npm:@sentry/warden" = { version = "latest", trust_policy_excludes = ["@sentry/warden"] }
+"aqua:Epistates/treemd" = "latest"
+"github:DeepanshuMishraa/leaf" = "latest"
+
+[settings]
+self_update.auto = true
+auto_install = true
+idiomatic_version_file_enable_tools = []
+minimum_release_age = "3d"
+
+[bootstrap.packages]
+"brew:coreutils" = "latest"
+"brew:openssl@3" = "latest"
+"brew-cask:docker-desktop" = "latest"
+"brew-cask:visual-studio-code" = "latest"
+
+[shell_alias]
+ll = "ls -al"
+ln = "ln -v"
+mkdir = "mkdir -p"
+path = "echo $PATH | tr -s ':' '\\n'"
+port = "lsof -nP -sTCP:LISTEN -i"
+vimrc = "$EDITOR ~/.vim/vimrc"
+vundles = "$EDITOR ~/.vim/vimrc.bundles"
+ghosttyrc = "$EDITOR ~/.config/ghostty/config"
+miserc = "$EDITOR ~/.config/mise/config.toml"
+zshrc = "$EDITOR $ZDOTDIR/.zshrc"
+clauderc = "$EDITOR ~/.claude/settings.json"
+claudemd = "$EDITOR ~/.claude/CLAUDE.md"
+
+# Link each file that git tracks in files/home to the same path under ~.
+[dotfile_groups.home]
+root = "files/home"
+manifest = "git"
+
+# Seed the machine-only config once. mise never overwrites it.
+[dotfiles]
+"~/.config/mise/config.local.toml" = { source = "~/.dotfiles/files/templates/config.local.toml", mode = "copy", permissions = "0600", create_if_missing = true }

@@ -135,8 +135,3 @@ let g:EditorConfig_exclude_patterns = ['fugitive://.*']
 " tpope/vim-commentary {{{
 nmap cm <Plug>Commentary
 " }}}
-" Local config {{{
-if filereadable($HOME . "/.vim/vimrc.local")
-  source ~/.vim/vimrc.local
-endif
-" }}}

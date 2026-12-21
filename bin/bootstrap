@@ -1,0 +1,35 @@
+#!/bin/bash
+# Set up this machine from ~/.dotfiles, or update it. Safe to run again.
+set -euo pipefail
+
+DOTFILES="$HOME/.dotfiles"
+MISE="$HOME/.local/bin/mise"
+CONFIG="$HOME/.config/mise/config.toml"
+SOURCE="$DOTFILES/files/home/.config/mise/config.toml"
+
+if [ "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)" != "$(cd "$DOTFILES" && pwd -P)" ]; then
+  echo "bootstrap: clone the repo to $DOTFILES and run it from there" >&2
+  exit 1
+fi
+
+# The brew: and brew-cask: packages need Homebrew.
+if [ ! -x /opt/homebrew/bin/brew ]; then
+  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+fi
+export PATH="/opt/homebrew/bin:$PATH"
+
+if [ ! -x "$MISE" ]; then
+  curl -fsSL https://mise.run | sh
+fi
+
+# The first mise bootstrap reads the global config through this link.
+# The home group keeps the same link after that.
+if [ -e "$CONFIG" ] && [ ! -L "$CONFIG" ]; then
+  echo "bootstrap: $CONFIG is a real file; move it aside and run again" >&2
+  exit 1
+fi
+mkdir -p "$(dirname "$CONFIG")"
+ln -sfn "$SOURCE" "$CONFIG"
+
+"$MISE" bootstrap --yes
+"$MISE" prune --yes
