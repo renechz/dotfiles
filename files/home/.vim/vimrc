@@ -126,9 +126,6 @@ nnoremap <silent> <leader>B :Buffers<CR>
 nnoremap <silent> <leader>; :Rg<CR>
 nnoremap <silent> <leader>? :History<CR>
 " }}}
-" lifepillar/colortemplate {{{
-let g:colortemplate_no_mappings = 1
-" }}}
 " sgur/vim-editorconfig {{{
 let g:EditorConfig_exclude_patterns = ['fugitive://.*']
 " }}}
