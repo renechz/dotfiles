@@ -31,7 +31,6 @@ export CLICOLOR=1
 
 # FZF
 export FZF_DEFAULT_COMMAND="fd --type file --follow --hidden --exclude .git"
-export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 
 # https://docs.brew.sh/Analytics
 export HOMEBREW_NO_ANALYTICS=1
@@ -46,3 +45,8 @@ source <(JUST_COMPLETE=zsh just)
 export -U PATH
 
 eval "$(starship init zsh)"
+
+# Plugins. [bootstrap.repos] in the mise config clones them.
+# Syntax highlighting must be last.
+source ~/.local/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+source ~/.local/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

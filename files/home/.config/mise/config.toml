@@ -44,6 +44,11 @@ minimum_release_age = "3d"
 "brew-cask:docker-desktop" = "latest"
 "brew-cask:visual-studio-code" = "latest"
 
+# zsh plugins, pinned to a commit. .zshrc sources them.
+[bootstrap.repos]
+"~/.local/share/zsh/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions.git", ref = "e52ee8ca55bcc56a17c828767a3f98f22a68d4eb" } # v0.7.1
+"~/.local/share/zsh/plugins/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git", ref = "db085e4661f6aafd24e5acb5b2e17e4dd5dddf3e" } # 0.8.0
+
 [shell_alias]
 ll = "ls -al"
 ln = "ln -v"

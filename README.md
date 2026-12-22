@@ -9,7 +9,7 @@ git clone https://github.com/renechz/dotfiles.git ~/.dotfiles
 ~/.dotfiles/bin/bootstrap
 ```
 
-[`bin/bootstrap`](bin/bootstrap) installs Homebrew and mise if they are missing, links the global mise config, and runs `mise bootstrap` (packages, dotfiles, tools) and `mise prune`. Run it again to update: `git -C ~/.dotfiles pull && ~/.dotfiles/bin/bootstrap`.
+[`bin/bootstrap`](bin/bootstrap) installs Homebrew and mise if they are missing, links the global mise config, and runs `mise bootstrap` (packages, zsh plugins, dotfiles, tools) and `mise prune`. Run it again to update: `git -C ~/.dotfiles pull && ~/.dotfiles/bin/bootstrap`.
 
 ## Machine-only files
 
