@@ -29,9 +29,6 @@ bindkey '^Q' push-line-or-edit
 # Colored ls output
 export CLICOLOR=1
 
-# FZF
-export FZF_DEFAULT_COMMAND="fd --type file --follow --hidden --exclude .git"
-
 # https://docs.brew.sh/Analytics
 export HOMEBREW_NO_ANALYTICS=1
 

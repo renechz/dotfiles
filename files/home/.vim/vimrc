@@ -120,12 +120,6 @@ cnoremap <Esc>f <S-Right>
 " ------------------------------------------------------------------------------
 " Plugins
 " ------------------------------------------------------------------------------
-" junegunn/fzf.vim {{{
-nnoremap <c-p> :Files<cr>
-nnoremap <silent> <leader>B :Buffers<CR>
-nnoremap <silent> <leader>; :Rg<CR>
-nnoremap <silent> <leader>? :History<CR>
-" }}}
 " sgur/vim-editorconfig {{{
 let g:EditorConfig_exclude_patterns = ['fugitive://.*']
 " }}}
